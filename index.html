@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Khushi ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background:linear-gradient(135deg,#fbc2eb,#a6c1ee);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+overflow-x:hidden;
+color:white;
+}
+
+/* Card container */
+
+.card{
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(12px);
+padding:40px;
+border-radius:25px;
+box-shadow:0 10px 40px rgba(0,0,0,0.2);
+max-width:650px;
+width:90%;
+}
+
+/* Title */
+
+h1{
+font-size:40px;
+margin-bottom:10px;
+animation: glow 2s infinite alternate;
+}
+
+@keyframes glow{
+from{ text-shadow:0 0 10px white;}
+to{ text-shadow:0 0 25px #ff4d6d;}
+}
+
+/* Message */
+
+.message{
+font-size:18px;
+margin-bottom:25px;
+line-height:1.6;
+}
+
+/* Button */
+
+button{
+padding:12px 25px;
+font-size:16px;
+border:none;
+border-radius:25px;
+background:#ff4d6d;
+color:white;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.08);
+background:#ff2c55;
+}
+
+/* Surprise message */
+
+#surprise{
+display:none;
+margin-top:20px;
+font-size:20px;
+}
+
+/* Video styling */
+
+video{
+margin-top:25px;
+width:320px;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* Floating hearts */
+
+.heart{
+position:fixed;
+bottom:-10px;
+font-size:20px;
+animation: floatUp 6s linear infinite;
+}
+
+@keyframes floatUp{
+0%{transform:translateY(0);}
+100%{transform:translateY(-100vh);}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>Happy Birthday My Love ❤️</h1>
+
+<div class="message">
+Khushi, you are the most beautiful part of my life.  
+Every moment with you feels magical. ✨  
+
+Today I just want you to know how special you are to me.  
+I love you endlessly. ❤️
+</div>
+
+<button onclick="showSurprise()">Open Your Surprise 🎁</button>
+
+<div id="surprise">
+🎉 Happy Birthday Khushi! You make my life brighter every single day ❤️
+</div>
+
+<video controls>
+<source src="khushi.mp4" type="video/mp4">
+</video>
+
+</div>
+
+<script>
+
+/* surprise message */
+
+function showSurprise(){
+document.getElementById("surprise").style.display="block";
+}
+
+/* floating hearts */
+
+function createHeart(){
+
+const heart=document.createElement("div");
+
+heart.classList.add("heart");
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.fontSize=(10+Math.random()*20)+"px";
+
+heart.style.animationDuration=(4+Math.random()*3)+"s";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},6000);
+
+}
+
+setInterval(createHeart,500);
+
+</script>
+
+</body>
+</html>
